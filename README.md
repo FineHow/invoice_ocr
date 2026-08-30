@@ -1,3 +1,5 @@
+
+
 <div align="center">
 <a name="readme-top"></a>
 <img height="120" src="https://img.icons8.com/?size=100&id=r3Bj0vDMZ1Fi&format=png&color=000000">
@@ -46,7 +48,7 @@ pip install -r requirements.txt
 ```返回到项目下目录
 cd..
 #启动后台
-uvicorn main:app --host 0.0.0.0 --port 8000
+uvicorn backend.main:app --host 0.0.0.0 --port 8000
 ```
 
 ## 🛩前端环境配置
